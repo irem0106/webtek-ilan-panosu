@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "firma": "TeknoYazılım",
+    "pozisyon": "Ön Yüz Geliştirici Stajyeri",
+    "alan": "on-yuz",
+    "tanim": "React ve CSS konularına hakim stajyer arıyoruz."
+  },
+  {
+    "id": 2,
+    "firma": "VeriAnaliz A.Ş.",
+    "pozisyon": "Veri Analisti",
+    "alan": "veri",
+    "tanim": "Python ve SQL bilen çalışma arkadaşı."
+  },
+  {
+    "id": 3,
+    "firma": "BulutSistem",
+    "pozisyon": "Sistem Uzman Yardımcısı",
+    "alan": "sistem",
+    "tanim": "Linux ve ağ yönetimi temel bilgisi olan."
+  },
+  {
+    "id": 4,
+    "firma": "KodAtölyesi",
+    "pozisyon": "Arka Uç Geliştirici",
+    "alan": "arka-uc",
+    "tanim": "Node.js veya C# deneyimi olan."
+  },
+  {
+    "id": 5,
+    "firma": "YapayZeka Lab",
+    "pozisyon": "Yapay Zeka Stajyeri",
+    "alan": "veri",
+    "tanim": "Makine öğrenmesi algoritmalarına meraklı."
+  },
+  {
+    "id": 6,
+    "firma": "WebTasarım Stüdyo",
+    "pozisyon": "UI/UX & Ön Yüz",
+    "alan": "on-yuz",
+    "tanim": "HTML, CSS ve Figma kullanabilen."
+  },
+  {
+    "id": 7,
+    "firma": "GüvenliAğ",
+    "pozisyon": "Sistem ve Siber Güvenlik Stajyeri",
+    "alan": "sistem",
+    "tanim": "Sistem güvenliği ve ağ protokolleri takibi."
+  },
+  {
+    "id": 8,
+    "firma": "MikroYazılım",
+    "pozisyon": "C# Backend Developer",
+    "alan": "arka-uc",
+    "tanim": "REST API ve katmanlı mimari konularında."
+  },
+  {
+    "id": 9,
+    "firma": "Inovasyon Bilişim",
+    "pozisyon": "Full Stack C++ & Python Stajyeri",
+    "alan": "arka-uc",
+    "tanim": "Masaüstü otomasyonu ve web servislerinde görev alacak stajyer."
+  },
+  {
+    "id": 10,
+    "firma": "VeriVizyon A.Ş.",
+    "pozisyon": "Veri Mühendisliği Stajyeri",
+    "alan": "veri",
+    "tanim": "Veri işleme ve görselleştirme projelerinde yer alacak adaylar."
+  }
+]
